@@ -1,0 +1,13 @@
+[package]
+name = "azure-blob-monitor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+futures = "0.3"
+
+
+azure_storage_blobs = "0.21.0"  
+arrow = "57.0.0"     
+parquet = "57.0.0"   
